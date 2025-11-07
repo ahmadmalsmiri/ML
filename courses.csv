@@ -1,0 +1,26 @@
+course_id,code,name,department,credits,level,tags,difficulty
+C001,CS101,Intro to Programming,CS,3,1,"programming,logic,python",0.494553884652901
+C002,CS102,Data Structures,CS,3,2,"programming,algorithms",0.561119935665328
+C003,CS201,Databases,CS,3,2,"databases,sql,design",0.406052145981619
+C004,CS202,Operating Systems,CS,3,3,"systems,concurrency",0.713285418727329
+C005,CS301,Machine Learning,CS,3,3,"ml,statistics,python",0.61024660957009
+C006,CS302,Recommender Systems,CS,3,4,"ml,recommender,python",0.654185214374803
+C007,MATH101,Calculus I,Math,3,1,"math,calculus",0.430918259454565
+C008,MATH102,Calculus II,Math,3,2,"math,calculus",0.446312043865621
+C009,MATH201,Linear Algebra,Math,3,2,"math,linear_algebra",0.473958888072417
+C010,STAT201,Statistics I,Math,3,2,"statistics,probability",0.498415911893295
+C011,STAT301,Applied Statistics,Math,3,3,"statistics,applied",0.537181453041423
+C012,ENG101,Academic Writing,Humanities,3,1,"writing,communication",0.515972119965639
+C013,ENG201,Technical Communication,Humanities,3,2,"writing,communication,technical",0.538424230577381
+C014,BIO101,Biology I,Biology,3,1,"biology,lab",0.566980095258855
+C015,BIO201,Genetics,Biology,3,2,"biology,genetics,lab",0.588995536688782
+C016,CHEM101,Chemistry I,Chemistry,3,1,"chemistry,lab",0.299292807682161
+C017,CHEM201,Organic Chemistry,Chemistry,3,2,"chemistry,organic,lab",0.520184928549209
+C018,BUS101,Intro to Business,Business,3,1,"management,economics",0.44380472539019
+C019,BUS201,Marketing Principles,Business,3,2,"marketing,communication",0.398060701358562
+C020,BUS301,Operations Research,Business,3,3,"optimization,analytics",0.565344097595427
+C021,ENGR101,Engineering Fundamentals,Engineering,3,1,"physics,math",0.525028691008095
+C022,PHYS101,Physics I,Physics,3,1,"physics,math",0.509923194711297
+C023,PHYS201,Physics II,Physics,3,2,"physics,math,lab",0.513737197758779
+C024,DS401,Data Ethics & Policy,CS,2,4,"ethics,policy,writing",0.543311746154286
+C025,CS401,Deep Learning,CS,3,4,"ml,deep_learning,python",0.608960954669203
